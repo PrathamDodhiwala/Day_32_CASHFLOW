@@ -1,0 +1,8 @@
+scenario,growth,cash_sales_share,cogs_share,collection_days_credit,inventory_days,supplier_days,opex_growth,annual_capex,annual_debt_repayment,annual_interest,annual_tax,reserve,annual_loan_proceeds,annual_dividends
+Base,0.08,0.2,0.6791666666666667,65,95,50,0.06,100,60,60,37.5,75,0,0
+Optimistic,0.12,0.2,0.65,50,75,60,0.03,80,60,55,45,75,0,0
+Pessimistic,-0.1,0.2,0.73,85,115,35,0.1,150,90,70,20,75,0,0
+Collections +10 days,0.08,0.2,0.6791666666666667,75,95,50,0.06,100,60,60,37.5,75,0,0
+Collections -10 days,0.08,0.2,0.6791666666666667,55,95,50,0.06,100,60,60,37.5,75,0,0
+Suppliers -10 days,0.08,0.2,0.6791666666666667,65,95,40,0.06,100,60,60,37.5,75,0,0
+Suppliers +10 days,0.08,0.2,0.6791666666666667,65,95,60,0.06,100,60,60,37.5,75,0,0
